@@ -1,0 +1,44 @@
+[
+  {
+    "model": "gemini-1.5-flash",
+    "success": {
+      "success": false,
+      "statusCode": 400
+    }
+  },
+  {
+    "model": "gemini-1.5-flash-8b",
+    "success": {
+      "success": false,
+      "statusCode": 400
+    }
+  },
+  {
+    "model": "gemini-1.5-pro",
+    "success": {
+      "success": false,
+      "statusCode": 400
+    }
+  },
+  {
+    "model": "gemini-2.0-flash",
+    "success": {
+      "success": false,
+      "statusCode": 400
+    }
+  },
+  {
+    "model": "gemini-2.0-flash-lite",
+    "success": {
+      "success": false,
+      "statusCode": 400
+    }
+  },
+  {
+    "model": "gemini-pro",
+    "success": {
+      "success": false,
+      "statusCode": 400
+    }
+  }
+]
